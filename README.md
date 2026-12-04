@@ -1,5 +1,8 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:22d3ee&height=260&section=header&text=Salah&fontSize=90&fontColor=ffffff" width="100%" alt="Salah" />
+</div>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:22d3ee&height=260&section=header&text=Salah&fontSize=90&fontColor=ffffff" alt="Salah" />
+
 </p>
 
 <p align="center">
