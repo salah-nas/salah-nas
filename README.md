@@ -1,4 +1,4 @@
-<p align="center">
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=260&section=header&text=Salah&fontSize=90&fontColor=ffffff&fontAlignY=38&desc=Desarrollo%20web%20%C2%B7%20Frontend%20%26%20Backend&descSize=20&descAlignY=62&descColor=7aa2f7" alt="Salah" />
 </p>
 
@@ -93,3 +93,4 @@ Mis repos más importantes están fijados arriba, en mi perfil.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=140&section=footer" alt="" />
 </p>
+
