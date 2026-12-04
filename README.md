@@ -1,9 +1,8 @@
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=260&section=header&text=Salah&fontSize=90&fontColor=ffffff&fontAlignY=38&desc=Desarrollo%20web%20%C2%B7%20Frontend%20%26%20Backend&descSize=20&descAlignY=62&descColor=7aa2f7" alt="Salah" />
+  <img src="banner.svg" alt="Salah" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&height=40&lines=Estudiante+de+DAW+en+Granada;Frontend+con+React+%2B+TypeScript;Backend+con+PHP%2C+Java+y+SQL;Buscando+mis+primeras+pr%C3%A1cticas" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -91,6 +90,6 @@ Mis repos más importantes están fijados arriba, en mi perfil.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=140&section=footer" alt="" />
+  <img src="banner.svg" alt="" width="100%" />
 </p>
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="45%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: 'Segoe UI', Verdana, Arial, sans-serif; text-anchor: middle; }
+    .name { font-size: 84px; font-weight: 800; fill: #ffffff; letter-spacing: 6px; }
+    .sub { font-size: 24px; fill: #e0f2fe; letter-spacing: 2px; opacity: 0; }
+    .s1 { animation: fade 9s infinite 0s; }
+    .s2 { animation: fade 9s infinite 3s; }
+    .s3 { animation: fade 9s infinite 6s; }
+    @keyframes fade { 0%{opacity:0} 6%{opacity:1} 30%{opacity:1} 36%{opacity:0} 100%{opacity:0} }
+    .c1 { animation: float 7s ease-in-out infinite; }
+    .c2 { animation: float 9s ease-in-out infinite reverse; }
+    .c3 { animation: float 11s ease-in-out infinite; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-18px)} }
+  </style>
+  <rect width="1000" height="280" rx="18" fill="url(#bg)"/>
+  <circle class="c1" cx="120" cy="70" r="55" fill="#ffffff" opacity="0.08"/>
+  <circle class="c2" cx="880" cy="200" r="80" fill="#ffffff" opacity="0.08"/>
+  <circle class="c3" cx="760" cy="55" r="30" fill="#ffffff" opacity="0.10"/>
+  <circle class="c2" cx="230" cy="225" r="38" fill="#ffffff" opacity="0.07"/>
+  <text class="t name" x="500" y="135">SALAH</text>
+  <rect x="250" y="155" width="500" height="3" fill="url(#line)"/>
+  <text class="t sub s1" x="500" y="205">Estudiante de DAW · Granada</text>
+  <text class="t sub s2" x="500" y="205">Frontend con React &amp; TypeScript</text>
+  <text class="t sub s3" x="500" y="205">Backend con PHP, Java &amp; SQL</text>
+</svg>
