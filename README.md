@@ -96,3 +96,7 @@ Mis repos más importantes están fijados arriba, en mi perfil.
   <img src="banner.svg" alt="" width="100%" />
 </p>
 
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:22d3ee&height=140&section=footer" width="100%" alt="" />
+</div>
