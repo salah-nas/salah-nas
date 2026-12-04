@@ -1,111 +1,81 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Salah&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Web%20%C2%B7%20Estudiante%20de%20DAW&descSize=20&descAlignY=60" alt="Banner" />
-</p>
-
-<!-- Texto animado -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=Hola%2C+soy+Salah+%F0%9F%91%8B;Estudiante+de+2%C2%BA+de+DAW+en+Granada;Me+encanta+React+y+el+desarrollo+web;Buscando+mi+primera+oportunidad+como+junior" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=260&section=header&text=Salah&fontSize=90&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Desarrollo%20web%20%C2%B7%20Frontend%20%26%20Backend&descSize=20&descAlignY=62&descColor=7aa2f7" alt="Salah" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IES-Polit%C3%A9cnico%20Hermenegildo%20Lanz-7aa2f7?style=for-the-badge&logo=academia&logoColor=white&labelColor=1a1b27" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&height=40&lines=Estudiante+de+DAW+en+Granada;Frontend+con+React+%2B+TypeScript;Backend+con+PHP%2C+Java+y+SQL;Buscando+mis+primeras+pr%C3%A1cticas" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/2%C2%BA%20DAW-IES%20Polit%C3%A9cnico%20Hermenegildo%20Lanz-7aa2f7?style=for-the-badge&logo=graduationcap&logoColor=white&labelColor=1a1b27" />
   <img src="https://img.shields.io/badge/Granada-Espa%C3%B1a-bb9af7?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1a1b27" />
-  <img src="https://img.shields.io/badge/Idiomas-Espa%C3%B1ol%20%7C%20%C3%81rabe-9ece6a?style=for-the-badge&logo=googletranslate&logoColor=white&labelColor=1a1b27" />
+  <img src="https://img.shields.io/badge/Espa%C3%B1ol%20%C2%B7%20%C3%81rabe-9ece6a?style=for-the-badge&logo=googletranslate&logoColor=white&labelColor=1a1b27" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Estado-Buscando%20pr%C3%A1cticas%20%2F%20primer%20empleo-2ea44f?style=flat-square" />
+  <img src="https://komarev.com/ping/?username=salah-nas&label=Visitas&color=7aa2f7&style=flat-square" alt="Visitas" />
+  <img src="https://img.shields.io/github/followers/salah-nas?style=flat-square&logo=github&labelColor=1a1b27&color=bb9af7" alt="Seguidores" />
+  <img src="https://img.shields.io/github/stars/salah-nas?style=flat-square&logo=github&labelColor=1a1b27&color=9ece6a" alt="Stars" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
-## 👨‍💻 Sobre mí
+## ⚡ Sobre mí
 
-> *"Me gusta entender el porqué de las cosas, no solo copiar soluciones."*
+Estudio 2º de Desarrollo de Aplicaciones Web y me centro sobre todo en frontend, aunque también trabajo con backend. Ahora mismo estoy a fondo con React y TypeScript, y lo siguiente es Node.js y algún framework de PHP.
 
-Soy estudiante de **Desarrollo de Aplicaciones Web** y me apasiona crear cosas para la web. Ahora mismo estoy profundizando en:
+Busco unas primeras prácticas o un puesto junior donde aprender en proyectos reales.
 
-| 🎨 Frontend | ⚙️ Backend | 🔭 Próximamente |
-|:---:|:---:|:---:|
-| HTML · CSS · JavaScript | PHP · Java · SQL | Node.js |
-| React · TypeScript | MySQL | Frameworks PHP/JS |
-| Tailwind CSS · Vite | | |
+<table align="center">
+  <tr>
+    <th align="center">🎨 Frontend</th>
+    <th align="center">⚙️ Backend</th>
+    <th align="center">🔭 Siguiente</th>
+  </tr>
+  <tr>
+    <td align="center">HTML · CSS · JavaScript<br>React · TypeScript<br>Tailwind · Vite</td>
+    <td align="center">PHP · Java<br>MySQL</td>
+    <td align="center">Node.js<br>Frameworks PHP/JS</td>
+  </tr>
+</table>
 
-🎯 **Objetivo:** conseguir experiencia real como **desarrollador web junior**.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
----
+## 🛠️ Stack
 
-## 🛠️ Tech Stack
-
-<h3 align="center">Lenguajes y tecnologías</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,java,php,mysql&perline=10&theme=dark" alt="Tecnologías" />
 </p>
 
-<h3 align="center">Herramientas</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,neovim,vscode,idea,nodejs&perline=10&theme=dark" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=git,github,neovim,vscode,idea,nodejs,linux&perline=10&theme=dark" alt="Herramientas" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
-## 🚀 Proyectos destacados
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>📦 <a href="https://github.com/salah-nas/nombre-repo-1">Proyecto 1</a></h4>
-      <p>Breve descripción de qué hace y para qué sirve.</p>
-      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td width="33%" valign="top">
-      <h4>📦 <a href="https://github.com/salah-nas/nombre-repo-2">Proyecto 2</a></h4>
-      <p>Breve descripción de qué hace y para qué sirve.</p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-    </td>
-    <td width="33%" valign="top">
-      <h4>📦 <a href="https://github.com/salah-nas/nombre-repo-3">Proyecto 3</a></h4>
-      <p>Breve descripción de qué hace y para qué sirve.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 Estadísticas
+## 🐍 Actividad
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=salah-nas&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salah-nas&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top lenguajes" />
+  <img src="https://raw.githubusercontent.com/salah-nas/salah-nas/output/github-contribution-grid-snake-dark.svg" alt="Contribuciones" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=salah-nas&theme=tokyonight&hide_border=true&background=1a1b27" alt="Racha" />
+  <img src="https://streak-stats.demolab.com?user=salah-nas&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7" alt="Racha" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
-## 🤝 Cómo trabajo
+## 🚀 Proyectos
 
-- 🔹 **Responsable** y comprometido con mi formación.
-- 🔹 Disfruto del **trabajo en equipo** y de aprender de los demás.
-- 🔹 Curioso: me gusta investigar, probar y mejorar.
+Mis repos más importantes están fijados arriba, en mi perfil.
 
-<details>
-<summary><b>🌱 Ahora mismo estoy aprendiendo…</b></summary>
-<br>
+<p align="center">
+  <a href="https://github.com/salah-nas?tab=repositories">
+    <img src="https://img.shields.io/badge/Ver%20todos%20mis%20repositorios-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="Repositorios" />
+  </a>
+</p>
 
-- Frameworks de frontend (React a fondo)
-- PHP y bases de datos
-- Buenas prácticas con Git y GitHub
-
-</details>
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 📫 Contacto
 
@@ -121,7 +91,6 @@ Soy estudiante de **Desarrollo de Aplicaciones Web** y me apasiona crear cosas p
   </a>
 </p>
 
-<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&animation=twinkling" alt="" />
 </p>
