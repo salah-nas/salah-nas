@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=240&section=header&text=Salah&fontSize=80&fontColor=ffffff" alt="Salah" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=260&section=header&text=Salah&fontSize=90&fontColor=ffffff&fontAlignY=38&desc=Desarrollo%20web%20%C2%B7%20Frontend%20%26%20Backend&descSize=20&descAlignY=62&descColor=7aa2f7" alt="Salah" />
 </p>
 
 <p align="center">
@@ -13,12 +13,11 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ping/?username=salah-nas&label=Visitas&color=7aa2f7&style=flat-square" alt="Visitas" />
   <img src="https://img.shields.io/github/followers/salah-nas?style=flat-square&logo=github&labelColor=1a1b27&color=bb9af7" alt="Seguidores" />
   <img src="https://img.shields.io/github/stars/salah-nas?style=flat-square&logo=github&labelColor=1a1b27&color=9ece6a" alt="Stars" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=2" width="100%" alt="" />
 
 ## ⚡ Sobre mí
 
@@ -39,7 +38,7 @@ Busco unas primeras prácticas o un puesto junior donde aprender en proyectos re
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=2" width="100%" alt="" />
 
 ## 🛠️ Stack
 
@@ -51,7 +50,7 @@ Busco unas primeras prácticas o un puesto junior donde aprender en proyectos re
   <img src="https://skillicons.dev/icons?i=git,github,neovim,vscode,idea,nodejs,linux&perline=10&theme=dark" alt="Herramientas" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=2" width="100%" alt="" />
 
 ## 🐍 Actividad
 
@@ -63,7 +62,7 @@ Busco unas primeras prácticas o un puesto junior donde aprender en proyectos re
   <img src="https://streak-stats.demolab.com?user=salah-nas&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7" alt="Racha" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=2" width="100%" alt="" />
 
 ## 🚀 Proyectos
 
@@ -75,7 +74,7 @@ Mis repos más importantes están fijados arriba, en mi perfil.
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=2" width="100%" alt="" />
 
 ## 📫 Contacto
 
@@ -92,5 +91,5 @@ Mis repos más importantes están fijados arriba, en mi perfil.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&animation=twinkling" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=140&section=footer" alt="" />
 </p>
